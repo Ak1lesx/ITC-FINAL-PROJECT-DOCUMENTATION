@@ -24,9 +24,39 @@
     </header>
 
     <main class="page">
+        <input type="radio" name="keyword" id="k-all" class="k-radio" checked>
+        <input type="radio" name="keyword" id="k-support" class="k-radio">
+        <input type="radio" name="keyword" id="k-network" class="k-radio">
+        <input type="radio" name="keyword" id="k-linux" class="k-radio">
+        <input type="radio" name="keyword" id="k-sql" class="k-radio">
+        <input type="radio" name="keyword" id="k-python" class="k-radio">
+        <input type="radio" name="keyword" id="k-javascript" class="k-radio">
+        <input type="radio" name="keyword" id="k-cloud" class="k-radio">
+        <input type="radio" name="keyword" id="k-security" class="k-radio">
+        <input type="radio" name="keyword" id="k-qa" class="k-radio">
+        <input type="radio" name="keyword" id="k-data" class="k-radio">
+        <input type="radio" name="keyword" id="k-developer" class="k-radio">
+        <input type="radio" name="keyword" id="k-analyst" class="k-radio">
+        <input type="radio" name="keyword" id="k-design" class="k-radio">
 
         <div class="job-tools">
-            <p class="job-count">60 jobs</p>
+            <div class="job-search">
+                <span class="search-label">Search</span>
+                <label for="k-all">All</label>
+                <label for="k-support">Support</label>
+                <label for="k-network">Network</label>
+                <label for="k-linux">Linux</label>
+                <label for="k-sql">SQL</label>
+                <label for="k-python">Python</label>
+                <label for="k-javascript">JavaScript</label>
+                <label for="k-cloud">Cloud</label>
+                <label for="k-security">Security</label>
+                <label for="k-qa">QA</label>
+                <label for="k-data">Data</label>
+                <label for="k-developer">Developer</label>
+                <label for="k-analyst">Analyst</label>
+                <label for="k-design">Design</label>
+            </div>
             <details class="job-jump">
                 <summary>Job Number</summary>
                 <div class="job-numbers">
@@ -101,11 +131,11 @@
         <section class="job-grid">
 
             <section class="job-list">
-                <article class="job-mini" id="job-1">
+                <article class="job-mini" id="job-1" data-tags="support network">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>IT Help Desk Technician</h2>
+                                <h2 data-num="1">IT Help Desk Technician</h2>
                                 <p>Answers user calls and tickets and fixes common computer problems.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -127,11 +157,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/7709268/pexels-photo-7709268.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="IT Help Desk Technician">
                 </article>
-                <article class="job-mini" id="job-2">
+                <article class="job-mini" id="job-2" data-tags="support analyst">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>IT Service Desk Analyst</h2>
+                                <h2 data-num="2">IT Service Desk Analyst</h2>
                                 <p>Handles support tickets and resolves incidents using set procedures.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -153,11 +183,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/8867473/pexels-photo-8867473.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="IT Service Desk Analyst">
                 </article>
-                <article class="job-mini" id="job-3">
+                <article class="job-mini" id="job-3" data-tags="support network">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Technical Support Specialist</h2>
+                                <h2 data-num="3">Technical Support Specialist</h2>
                                 <p>Troubleshoots hardware, software and network issues for users.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -179,11 +209,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/7709152/pexels-photo-7709152.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Technical Support Specialist">
                 </article>
-                <article class="job-mini" id="job-4">
+                <article class="job-mini" id="job-4" data-tags="support">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Desktop Support Technician</h2>
+                                <h2 data-num="4">Desktop Support Technician</h2>
                                 <p>Sets up and repairs office computers, printers and peripherals.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -205,11 +235,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/6754846/pexels-photo-6754846.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Desktop Support Technician">
                 </article>
-                <article class="job-mini" id="job-5">
+                <article class="job-mini" id="job-5" data-tags="support">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>IT Support Specialist</h2>
+                                <h2 data-num="5">IT Support Specialist</h2>
                                 <p>Gives day-to-day technical help and maintains company devices.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -231,11 +261,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/6804585/pexels-photo-6804585.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="IT Support Specialist">
                 </article>
-                <article class="job-mini" id="job-6">
+                <article class="job-mini" id="job-6" data-tags="network">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>IT Field Technician</h2>
+                                <h2 data-num="6">IT Field Technician</h2>
                                 <p>Travels to sites to install, repair and replace IT equipment.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -257,11 +287,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/9242901/pexels-photo-9242901.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="IT Field Technician">
                 </article>
-                <article class="job-mini" id="job-7">
+                <article class="job-mini" id="job-7" data-tags="support">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>IT Assistant / Staff</h2>
+                                <h2 data-num="7">IT Assistant / Staff</h2>
                                 <p>Helps the IT team with support tasks, setups and basic maintenance.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -283,11 +313,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/40184172/pexels-photo-40184172.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="IT Assistant / Staff">
                 </article>
-                <article class="job-mini" id="job-8">
+                <article class="job-mini" id="job-8" data-tags="support sql data analyst">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Application Support Analyst</h2>
+                                <h2 data-num="8">Application Support Analyst</h2>
                                 <p>Monitors business applications and fixes issues users report.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -309,11 +339,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/12899167/pexels-photo-12899167.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Application Support Analyst">
                 </article>
-                <article class="job-mini" id="job-9">
+                <article class="job-mini" id="job-9" data-tags="support">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Product Support Specialist</h2>
+                                <h2 data-num="9">Product Support Specialist</h2>
                                 <p>Helps customers use a product and solves their technical problems.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -335,11 +365,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/8296989/pexels-photo-8296989.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Product Support Specialist">
                 </article>
-                <article class="job-mini" id="job-10">
+                <article class="job-mini" id="job-10" data-tags="support">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Customer Technical Support Representative</h2>
+                                <h2 data-num="10">Customer Technical Support Representative</h2>
                                 <p>Assists customers by phone, chat or email with technical issues.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -361,11 +391,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/7709261/pexels-photo-7709261.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Customer Technical Support Representative">
                 </article>
-                <article class="job-mini" id="job-11">
+                <article class="job-mini" id="job-11" data-tags="network">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>NOC (Network Operations Center) Technician</h2>
+                                <h2 data-num="11">NOC (Network Operations Center) Technician</h2>
                                 <p>Monitors networks and systems around the clock and escalates outages.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -387,11 +417,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/5380586/pexels-photo-5380586.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="NOC (Network Operations Center) Technician">
                 </article>
-                <article class="job-mini" id="job-12">
+                <article class="job-mini" id="job-12" data-tags="support">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>IT Operations Associate</h2>
+                                <h2 data-num="12">IT Operations Associate</h2>
                                 <p>Supports daily IT operations such as monitoring, backups and routine tasks.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -413,11 +443,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/37605911/pexels-photo-37605911.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="IT Operations Associate">
                 </article>
-                <article class="job-mini" id="job-13">
+                <article class="job-mini" id="job-13" data-tags="linux">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Junior Systems Administrator</h2>
+                                <h2 data-num="13">Junior Systems Administrator</h2>
                                 <p>Helps manage servers, user accounts and system updates.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -439,11 +469,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/6804586/pexels-photo-6804586.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Junior Systems Administrator">
                 </article>
-                <article class="job-mini" id="job-14">
+                <article class="job-mini" id="job-14" data-tags="network">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Junior Network Administrator</h2>
+                                <h2 data-num="14">Junior Network Administrator</h2>
                                 <p>Assists in maintaining routers, switches and company networks.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -465,11 +495,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/6466143/pexels-photo-6466143.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Junior Network Administrator">
                 </article>
-                <article class="job-mini" id="job-15">
+                <article class="job-mini" id="job-15" data-tags="network qa">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Junior Network Technician</h2>
+                                <h2 data-num="15">Junior Network Technician</h2>
                                 <p>Installs and tests network cables, devices and connections.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -491,11 +521,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/2881224/pexels-photo-2881224.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Junior Network Technician">
                 </article>
-                <article class="job-mini" id="job-16">
+                <article class="job-mini" id="job-16" data-tags="support linux">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Junior Linux Administrator</h2>
+                                <h2 data-num="16">Junior Linux Administrator</h2>
                                 <p>Supports Linux servers with updates, user accounts and basic scripts.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -517,11 +547,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Junior Linux Administrator">
                 </article>
-                <article class="job-mini" id="job-17">
+                <article class="job-mini" id="job-17" data-tags="network data">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Data Center Technician</h2>
+                                <h2 data-num="17">Data Center Technician</h2>
                                 <p>Installs, maintains and troubleshoots servers inside data centers.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -543,11 +573,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/38246354/pexels-photo-38246354.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Data Center Technician">
                 </article>
-                <article class="job-mini" id="job-18">
+                <article class="job-mini" id="job-18" data-tags="">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>IT Asset Management (ITAM) Associate</h2>
+                                <h2 data-num="18">IT Asset Management (ITAM) Associate</h2>
                                 <p>Tracks company hardware and software from purchase to disposal.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -569,11 +599,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/5498201/pexels-photo-5498201.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="IT Asset Management (ITAM) Associate">
                 </article>
-                <article class="job-mini" id="job-19">
+                <article class="job-mini" id="job-19" data-tags="security">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Endpoint / Device Management Associate</h2>
+                                <h2 data-num="19">Endpoint / Device Management Associate</h2>
                                 <p>Manages laptops and phones, including updates, using device management tools.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -595,11 +625,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/19328774/pexels-photo-19328774.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Endpoint / Device Management Associate">
                 </article>
-                <article class="job-mini" id="job-20">
+                <article class="job-mini" id="job-20" data-tags="python javascript data developer">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Junior Software Developer</h2>
+                                <h2 data-num="20">Junior Software Developer</h2>
                                 <p>Writes and tests code with guidance from senior developers.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -621,11 +651,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/16323581/pexels-photo-16323581.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Junior Software Developer">
                 </article>
-                <article class="job-mini" id="job-21">
+                <article class="job-mini" id="job-21" data-tags="sql qa">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Associate Software Engineer</h2>
+                                <h2 data-num="21">Associate Software Engineer</h2>
                                 <p>Builds and fixes software features as an entry-level engineer.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -647,11 +677,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/36706459/pexels-photo-36706459.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Associate Software Engineer">
                 </article>
-                <article class="job-mini" id="job-22">
+                <article class="job-mini" id="job-22" data-tags="javascript developer design">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Junior Web Developer</h2>
+                                <h2 data-num="22">Junior Web Developer</h2>
                                 <p>Builds and maintains websites using HTML, CSS and JavaScript.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -673,11 +703,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/4578665/pexels-photo-4578665.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Junior Web Developer">
                 </article>
-                <article class="job-mini" id="job-23">
+                <article class="job-mini" id="job-23" data-tags="javascript developer design">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Junior Front-End Developer</h2>
+                                <h2 data-num="23">Junior Front-End Developer</h2>
                                 <p>Creates the parts of a website or app that users see and click.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -699,11 +729,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/16592498/pexels-photo-16592498.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Junior Front-End Developer">
                 </article>
-                <article class="job-mini" id="job-24">
+                <article class="job-mini" id="job-24" data-tags="sql python developer">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Junior Back-End Developer</h2>
+                                <h2 data-num="24">Junior Back-End Developer</h2>
                                 <p>Builds the server logic, databases and APIs behind applications.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -725,11 +755,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/4078342/pexels-photo-4078342.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Junior Back-End Developer">
                 </article>
-                <article class="job-mini" id="job-25">
+                <article class="job-mini" id="job-25" data-tags="sql javascript developer">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Junior Full-Stack Developer</h2>
+                                <h2 data-num="25">Junior Full-Stack Developer</h2>
                                 <p>Works on both the front end and back end of web applications.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -751,11 +781,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/3861958/pexels-photo-3861958.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Junior Full-Stack Developer">
                 </article>
-                <article class="job-mini" id="job-26">
+                <article class="job-mini" id="job-26" data-tags="qa developer">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Junior Mobile App Developer (iOS / Android)</h2>
+                                <h2 data-num="26">Junior Mobile App Developer (iOS / Android)</h2>
                                 <p>Builds Android and iOS apps with guidance from senior developers.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -777,11 +807,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/33797245/pexels-photo-33797245.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Junior Mobile App Developer (iOS / Android)">
                 </article>
-                <article class="job-mini" id="job-27">
+                <article class="job-mini" id="job-27" data-tags="developer">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Junior WordPress / CMS Developer</h2>
+                                <h2 data-num="27">Junior WordPress / CMS Developer</h2>
                                 <p>Builds and customizes websites using WordPress or other CMS tools.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -803,11 +833,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/4405384/pexels-photo-4405384.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Junior WordPress / CMS Developer">
                 </article>
-                <article class="job-mini" id="job-28">
+                <article class="job-mini" id="job-28" data-tags="sql python javascript qa developer">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Junior API / Integration Developer</h2>
+                                <h2 data-num="28">Junior API / Integration Developer</h2>
                                 <p>Connects apps and systems by building and testing APIs.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -829,11 +859,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/34804020/pexels-photo-34804020.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Junior API / Integration Developer">
                 </article>
-                <article class="job-mini" id="job-29">
+                <article class="job-mini" id="job-29" data-tags="developer">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Junior Low-Code / No-Code Developer</h2>
+                                <h2 data-num="29">Junior Low-Code / No-Code Developer</h2>
                                 <p>Builds apps and workflows with visual tools like Power Apps.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -855,11 +885,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/3861972/pexels-photo-3861972.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Junior Low-Code / No-Code Developer">
                 </article>
-                <article class="job-mini" id="job-30">
+                <article class="job-mini" id="job-30" data-tags="python data developer">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Junior AI / Automation Developer</h2>
+                                <h2 data-num="30">Junior AI / Automation Developer</h2>
                                 <p>Builds automations and AI-powered workflows that save manual work.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -881,11 +911,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/30530402/pexels-photo-30530402.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Junior AI / Automation Developer">
                 </article>
-                <article class="job-mini" id="job-31">
+                <article class="job-mini" id="job-31" data-tags="qa">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Manual QA Tester</h2>
+                                <h2 data-num="31">Manual QA Tester</h2>
                                 <p>Tests software by hand and reports the bugs found.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -907,11 +937,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/6804071/pexels-photo-6804071.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Manual QA Tester">
                 </article>
-                <article class="job-mini" id="job-32">
+                <article class="job-mini" id="job-32" data-tags="sql qa analyst">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Junior QA Analyst</h2>
+                                <h2 data-num="32">Junior QA Analyst</h2>
                                 <p>Plans test cases and checks that software meets quality standards.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -933,11 +963,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/6804071/pexels-photo-6804071.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Junior QA Analyst">
                 </article>
-                <article class="job-mini" id="job-33">
+                <article class="job-mini" id="job-33" data-tags="python javascript qa design">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Junior QA Automation Tester</h2>
+                                <h2 data-num="33">Junior QA Automation Tester</h2>
                                 <p>Writes scripts that test software automatically.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -959,11 +989,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/16323581/pexels-photo-16323581.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Junior QA Automation Tester">
                 </article>
-                <article class="job-mini" id="job-34">
+                <article class="job-mini" id="job-34" data-tags="qa">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Game Tester</h2>
+                                <h2 data-num="34">Game Tester</h2>
                                 <p>Plays games before release to find and report bugs.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -985,11 +1015,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/6942375/pexels-photo-6942375.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Game Tester">
                 </article>
-                <article class="job-mini" id="job-35">
+                <article class="job-mini" id="job-35" data-tags="">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Software Verification &amp; Validation Associate</h2>
+                                <h2 data-num="35">Software Verification &amp; Validation Associate</h2>
                                 <p>Checks that software meets its requirements and works as intended.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -1011,11 +1041,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/9242892/pexels-photo-9242892.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Software Verification & Validation Associate">
                 </article>
-                <article class="job-mini" id="job-36">
+                <article class="job-mini" id="job-36" data-tags="sql data analyst">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Junior Data Analyst</h2>
+                                <h2 data-num="36">Junior Data Analyst</h2>
                                 <p>Cleans and studies data to find useful insights.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -1037,11 +1067,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/6694560/pexels-photo-6694560.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Junior Data Analyst">
                 </article>
-                <article class="job-mini" id="job-37">
+                <article class="job-mini" id="job-37" data-tags="sql data analyst design">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Junior Business Intelligence (BI) Analyst</h2>
+                                <h2 data-num="37">Junior Business Intelligence (BI) Analyst</h2>
                                 <p>Builds dashboards and reports that help businesses make decisions.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -1063,11 +1093,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/5833747/pexels-photo-5833747.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Junior Business Intelligence (BI) Analyst">
                 </article>
-                <article class="job-mini" id="job-38">
+                <article class="job-mini" id="job-38" data-tags="sql data analyst">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Reporting Analyst</h2>
+                                <h2 data-num="38">Reporting Analyst</h2>
                                 <p>Prepares regular reports from company data.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -1089,11 +1119,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/5466250/pexels-photo-5466250.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Reporting Analyst">
                 </article>
-                <article class="job-mini" id="job-39">
+                <article class="job-mini" id="job-39" data-tags="sql data">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Data Operations Associate</h2>
+                                <h2 data-num="39">Data Operations Associate</h2>
                                 <p>Keeps data accurate, organized and moving smoothly between systems.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -1115,11 +1145,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/2881233/pexels-photo-2881233.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Data Operations Associate">
                 </article>
-                <article class="job-mini" id="job-40">
+                <article class="job-mini" id="job-40" data-tags="sql">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Junior Database Administrator (DBA)</h2>
+                                <h2 data-num="40">Junior Database Administrator (DBA)</h2>
                                 <p>Helps manage, back up and secure databases.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -1141,11 +1171,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/17489156/pexels-photo-17489156.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Junior Database Administrator (DBA)">
                 </article>
-                <article class="job-mini" id="job-41">
+                <article class="job-mini" id="job-41" data-tags="sql data developer design">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Junior SQL / Database Developer</h2>
+                                <h2 data-num="41">Junior SQL / Database Developer</h2>
                                 <p>Writes SQL queries and builds database structures.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -1167,11 +1197,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/37730211/pexels-photo-37730211.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Junior SQL / Database Developer">
                 </article>
-                <article class="job-mini" id="job-42">
+                <article class="job-mini" id="job-42" data-tags="data">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>AI Data / Code Evaluator</h2>
+                                <h2 data-num="42">AI Data / Code Evaluator</h2>
                                 <p>Reviews AI-generated answers and code for accuracy and quality.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -1193,11 +1223,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/30530412/pexels-photo-30530412.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="AI Data / Code Evaluator">
                 </article>
-                <article class="job-mini" id="job-43">
+                <article class="job-mini" id="job-43" data-tags="support network linux cloud">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Cloud Support Associate</h2>
+                                <h2 data-num="43">Cloud Support Associate</h2>
                                 <p>Helps customers solve problems on cloud platforms like AWS or Azure.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -1219,11 +1249,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/37730212/pexels-photo-37730212.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Cloud Support Associate">
                 </article>
-                <article class="job-mini" id="job-44">
+                <article class="job-mini" id="job-44" data-tags="linux cloud">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Junior Cloud Operations Technician</h2>
+                                <h2 data-num="44">Junior Cloud Operations Technician</h2>
                                 <p>Monitors and maintains cloud servers and services.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -1245,11 +1275,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/5380603/pexels-photo-5380603.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Junior Cloud Operations Technician">
                 </article>
-                <article class="job-mini" id="job-45">
+                <article class="job-mini" id="job-45" data-tags="linux cloud qa">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Junior DevOps Engineer</h2>
+                                <h2 data-num="45">Junior DevOps Engineer</h2>
                                 <p>Helps automate software building, testing and deployment.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -1271,11 +1301,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/5380792/pexels-photo-5380792.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Junior DevOps Engineer">
                 </article>
-                <article class="job-mini" id="job-46">
+                <article class="job-mini" id="job-46" data-tags="qa">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Build &amp; Release Associate</h2>
+                                <h2 data-num="46">Build &amp; Release Associate</h2>
                                 <p>Prepares and ships new software versions to production.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -1297,11 +1327,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/5380589/pexels-photo-5380589.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Build & Release Associate">
                 </article>
-                <article class="job-mini" id="job-47">
+                <article class="job-mini" id="job-47" data-tags="network security analyst">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>SOC (Security Operations Center) Analyst (Tier 1)</h2>
+                                <h2 data-num="47">SOC (Security Operations Center) Analyst (Tier 1)</h2>
                                 <p>Watches security alerts and escalates real threats.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -1323,11 +1353,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/5380643/pexels-photo-5380643.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="SOC (Security Operations Center) Analyst (Tier 1)">
                 </article>
-                <article class="job-mini" id="job-48">
+                <article class="job-mini" id="job-48" data-tags="network security data analyst">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Junior Information Security Analyst</h2>
+                                <h2 data-num="48">Junior Information Security Analyst</h2>
                                 <p>Helps protect systems and data by checking for security risks.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -1349,11 +1379,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/34258666/pexels-photo-34258666.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Junior Information Security Analyst">
                 </article>
-                <article class="job-mini" id="job-49">
+                <article class="job-mini" id="job-49" data-tags="security analyst">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Identity &amp; Access Management (IAM) Analyst</h2>
+                                <h2 data-num="49">Identity &amp; Access Management (IAM) Analyst</h2>
                                 <p>Manages who can access which systems and accounts.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -1375,11 +1405,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/4973899/pexels-photo-4973899.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Identity & Access Management (IAM) Analyst">
                 </article>
-                <article class="job-mini" id="job-50">
+                <article class="job-mini" id="job-50" data-tags="">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>IT Audit Associate</h2>
+                                <h2 data-num="50">IT Audit Associate</h2>
                                 <p>Checks that IT systems and controls follow rules and standards.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -1401,11 +1431,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/33175649/pexels-photo-33175649.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="IT Audit Associate">
                 </article>
-                <article class="job-mini" id="job-51">
+                <article class="job-mini" id="job-51" data-tags="support security analyst">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Junior GRC (Governance, Risk, and Compliance) Analyst</h2>
+                                <h2 data-num="51">Junior GRC (Governance, Risk, and Compliance) Analyst</h2>
                                 <p>Supports security policies, risk checks and compliance work.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -1427,11 +1457,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/33175673/pexels-photo-33175673.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Junior GRC (Governance, Risk, and Compliance) Analyst">
                 </article>
-                <article class="job-mini" id="job-52">
+                <article class="job-mini" id="job-52" data-tags="sql analyst">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Junior IT Business Analyst</h2>
+                                <h2 data-num="52">Junior IT Business Analyst</h2>
                                 <p>Gathers business needs and turns them into IT requirements.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -1453,11 +1483,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/7693109/pexels-photo-7693109.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Junior IT Business Analyst">
                 </article>
-                <article class="job-mini" id="job-53">
+                <article class="job-mini" id="job-53" data-tags="sql analyst">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Junior Systems Analyst</h2>
+                                <h2 data-num="53">Junior Systems Analyst</h2>
                                 <p>Studies how systems work and suggests improvements.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -1479,11 +1509,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/7869061/pexels-photo-7869061.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Junior Systems Analyst">
                 </article>
-                <article class="job-mini" id="job-54">
+                <article class="job-mini" id="job-54" data-tags="data">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>ERP Consultant Trainee (SAP / Oracle / NetSuite / Odoo)</h2>
+                                <h2 data-num="54">ERP Consultant Trainee (SAP / Oracle / NetSuite / Odoo)</h2>
                                 <p>Learns to set up business software for accounting, inventory and sales.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -1505,11 +1535,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/7054391/pexels-photo-7054391.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="ERP Consultant Trainee (SAP / Oracle / NetSuite / Odoo)">
                 </article>
-                <article class="job-mini" id="job-55">
+                <article class="job-mini" id="job-55" data-tags="data">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Junior CRM Administrator (Salesforce / HubSpot)</h2>
+                                <h2 data-num="55">Junior CRM Administrator (Salesforce / HubSpot)</h2>
                                 <p>Manages customer data and workflows in a CRM platform.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -1531,11 +1561,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/7693109/pexels-photo-7693109.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Junior CRM Administrator (Salesforce / HubSpot)">
                 </article>
-                <article class="job-mini" id="job-56">
+                <article class="job-mini" id="job-56" data-tags="javascript">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Junior ServiceNow Administrator</h2>
+                                <h2 data-num="56">Junior ServiceNow Administrator</h2>
                                 <p>Maintains the ServiceNow platform used for IT tickets and workflows.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -1557,11 +1587,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/95916/pexels-photo-95916.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Junior ServiceNow Administrator">
                 </article>
-                <article class="job-mini" id="job-57">
+                <article class="job-mini" id="job-57" data-tags="design">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Junior UI/UX Designer</h2>
+                                <h2 data-num="57">Junior UI/UX Designer</h2>
                                 <p>Designs app and website screens that are easy to use.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -1583,11 +1613,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/196645/pexels-photo-196645.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Junior UI/UX Designer">
                 </article>
-                <article class="job-mini" id="job-58">
+                <article class="job-mini" id="job-58" data-tags="">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Junior Technical Writer</h2>
+                                <h2 data-num="58">Junior Technical Writer</h2>
                                 <p>Writes guides and documentation for software and processes.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -1609,11 +1639,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/5058920/pexels-photo-5058920.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Junior Technical Writer">
                 </article>
-                <article class="job-mini" id="job-59">
+                <article class="job-mini" id="job-59" data-tags="">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>IT Project Coordinator</h2>
+                                <h2 data-num="59">IT Project Coordinator</h2>
                                 <p>Tracks tasks, schedules and updates for IT projects.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -1635,11 +1665,11 @@
                     </div>
                     <img loading="lazy" src="https://images.pexels.com/photos/6804093/pexels-photo-6804093.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="IT Project Coordinator">
                 </article>
-                <article class="job-mini" id="job-60">
+                <article class="job-mini" id="job-60" data-tags="sql data analyst">
                     <div class="job-info">
                         <details>
                             <summary>
-                                <h2>Associate Product Analyst / Associate Product Manager</h2>
+                                <h2 data-num="60">Associate Product Analyst / Associate Product Manager</h2>
                                 <p>Studies product data and helps decide what features to build.</p>
                                 <span class="more">Click to view required skills &amp; job link</span>
                             </summary>
@@ -1665,6 +1695,7 @@
 
         </section>
 
+        <p class="job-count"></p>
     </main>
 
     <footer class="site-footer">

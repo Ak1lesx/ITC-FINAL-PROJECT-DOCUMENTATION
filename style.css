@@ -179,9 +179,11 @@ body>main {
     padding: 0 20px;
     display: flex;
     align-items: stretch;
+    
     justify-content: space-between;
     gap: 40px;
     min-height: calc(100vh - 116px);
+    
 }
 
 .hero-left {
@@ -296,6 +298,7 @@ body>main {
     counter-reset: job;
     display: grid;
     grid-template-columns: 1fr;
+    
     gap: 25px;
     max-width: 900px;
     margin: 0 auto 50px;
@@ -958,4 +961,306 @@ html.light .skill-list li {
 
 html.light .member:hover {
     border-color: #111;
+}
+
+.page:has(.job-grid) {
+    display: flex;
+    flex-direction: column;
+}
+
+.page:has(.job-grid)>:not(.k-radio) {
+    width: 100%;
+}
+
+.page {
+    counter-reset: shown;
+}
+
+.k-radio {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.job-tools {
+    order: 0;
+}
+
+.page-title {
+    order: 2;
+}
+
+.page-intro {
+    order: 3;
+}
+
+.job-grid {
+    order: 4;
+}
+
+.job-count {
+    order: 1;
+    margin: 0 auto 20px;
+    text-align: center;
+}
+
+.job-count::before {
+    content: "Showing " counter(shown) " of 60 jobs";
+}
+
+.job-mini {
+    counter-increment: shown;
+    scroll-margin-top: 110px;
+}
+
+.job-list .job-mini h2::before {
+    counter-increment: none;
+    content: attr(data-num) ". ";
+}
+
+.job-search {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 14px;
+    overflow-x: auto;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 40px;
+    scrollbar-width: thin;
+}
+
+.search-label {
+    flex: none;
+    margin-right: 4px;
+    font-weight: 600;
+    color: #888;
+}
+
+.job-search label {
+    flex: none;
+    cursor: pointer;
+    padding: 6px 14px;
+    font-size: 0.9rem;
+    border: 1px solid var(--border);
+    border-radius: 30px;
+    transition: all 0.3s;
+}
+
+.job-search label:hover {
+    background: var(--border);
+}
+
+.page:has(#k-all:checked) label[for="k-all"] {
+    background: var(--accent);
+    color: var(--accent-text);
+    border-color: var(--accent);
+}
+
+.page:has(#k-all:focus-visible) label[for="k-all"] {
+    outline: 2px solid #888;
+    outline-offset: 2px;
+}
+
+.page:has(#k-support:checked) .job-mini:not([data-tags~="support"]) {
+    display: none;
+}
+
+.page:has(#k-support:checked) label[for="k-support"] {
+    background: var(--accent);
+    color: var(--accent-text);
+    border-color: var(--accent);
+}
+
+.page:has(#k-support:focus-visible) label[for="k-support"] {
+    outline: 2px solid #888;
+    outline-offset: 2px;
+}
+
+.page:has(#k-network:checked) .job-mini:not([data-tags~="network"]) {
+    display: none;
+}
+
+.page:has(#k-network:checked) label[for="k-network"] {
+    background: var(--accent);
+    color: var(--accent-text);
+    border-color: var(--accent);
+}
+
+.page:has(#k-network:focus-visible) label[for="k-network"] {
+    outline: 2px solid #888;
+    outline-offset: 2px;
+}
+
+.page:has(#k-linux:checked) .job-mini:not([data-tags~="linux"]) {
+    display: none;
+}
+
+.page:has(#k-linux:checked) label[for="k-linux"] {
+    background: var(--accent);
+    color: var(--accent-text);
+    border-color: var(--accent);
+}
+
+.page:has(#k-linux:focus-visible) label[for="k-linux"] {
+    outline: 2px solid #888;
+    outline-offset: 2px;
+}
+
+.page:has(#k-sql:checked) .job-mini:not([data-tags~="sql"]) {
+    display: none;
+}
+
+.page:has(#k-sql:checked) label[for="k-sql"] {
+    background: var(--accent);
+    color: var(--accent-text);
+    border-color: var(--accent);
+}
+
+.page:has(#k-sql:focus-visible) label[for="k-sql"] {
+    outline: 2px solid #888;
+    outline-offset: 2px;
+}
+
+.page:has(#k-python:checked) .job-mini:not([data-tags~="python"]) {
+    display: none;
+}
+
+.page:has(#k-python:checked) label[for="k-python"] {
+    background: var(--accent);
+    color: var(--accent-text);
+    border-color: var(--accent);
+}
+
+.page:has(#k-python:focus-visible) label[for="k-python"] {
+    outline: 2px solid #888;
+    outline-offset: 2px;
+}
+
+.page:has(#k-javascript:checked) .job-mini:not([data-tags~="javascript"]) {
+    display: none;
+}
+
+.page:has(#k-javascript:checked) label[for="k-javascript"] {
+    background: var(--accent);
+    color: var(--accent-text);
+    border-color: var(--accent);
+}
+
+.page:has(#k-javascript:focus-visible) label[for="k-javascript"] {
+    outline: 2px solid #888;
+    outline-offset: 2px;
+}
+
+.page:has(#k-cloud:checked) .job-mini:not([data-tags~="cloud"]) {
+    display: none;
+}
+
+.page:has(#k-cloud:checked) label[for="k-cloud"] {
+    background: var(--accent);
+    color: var(--accent-text);
+    border-color: var(--accent);
+}
+
+.page:has(#k-cloud:focus-visible) label[for="k-cloud"] {
+    outline: 2px solid #888;
+    outline-offset: 2px;
+}
+
+.page:has(#k-security:checked) .job-mini:not([data-tags~="security"]) {
+    display: none;
+}
+
+.page:has(#k-security:checked) label[for="k-security"] {
+    background: var(--accent);
+    color: var(--accent-text);
+    border-color: var(--accent);
+}
+
+.page:has(#k-security:focus-visible) label[for="k-security"] {
+    outline: 2px solid #888;
+    outline-offset: 2px;
+}
+
+.page:has(#k-qa:checked) .job-mini:not([data-tags~="qa"]) {
+    display: none;
+}
+
+.page:has(#k-qa:checked) label[for="k-qa"] {
+    background: var(--accent);
+    color: var(--accent-text);
+    border-color: var(--accent);
+}
+
+.page:has(#k-qa:focus-visible) label[for="k-qa"] {
+    outline: 2px solid #888;
+    outline-offset: 2px;
+}
+
+.page:has(#k-data:checked) .job-mini:not([data-tags~="data"]) {
+    display: none;
+}
+
+.page:has(#k-data:checked) label[for="k-data"] {
+    background: var(--accent);
+    color: var(--accent-text);
+    border-color: var(--accent);
+}
+
+.page:has(#k-data:focus-visible) label[for="k-data"] {
+    outline: 2px solid #888;
+    outline-offset: 2px;
+}
+
+.page:has(#k-developer:checked) .job-mini:not([data-tags~="developer"]) {
+    display: none;
+}
+
+.page:has(#k-developer:checked) label[for="k-developer"] {
+    background: var(--accent);
+    color: var(--accent-text);
+    border-color: var(--accent);
+}
+
+.page:has(#k-developer:focus-visible) label[for="k-developer"] {
+    outline: 2px solid #888;
+    outline-offset: 2px;
+}
+
+.page:has(#k-analyst:checked) .job-mini:not([data-tags~="analyst"]) {
+    display: none;
+}
+
+.page:has(#k-analyst:checked) label[for="k-analyst"] {
+    background: var(--accent);
+    color: var(--accent-text);
+    border-color: var(--accent);
+}
+
+.page:has(#k-analyst:focus-visible) label[for="k-analyst"] {
+    outline: 2px solid #888;
+    outline-offset: 2px;
+}
+
+.page:has(#k-design:checked) .job-mini:not([data-tags~="design"]) {
+    display: none;
+}
+
+.page:has(#k-design:checked) label[for="k-design"] {
+    background: var(--accent);
+    color: var(--accent-text);
+    border-color: var(--accent);
+}
+
+.page:has(#k-design:focus-visible) label[for="k-design"] {
+    outline: 2px solid #888;
+    outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+    .job-search {
+        border-radius: 24px;
+    }
 }
